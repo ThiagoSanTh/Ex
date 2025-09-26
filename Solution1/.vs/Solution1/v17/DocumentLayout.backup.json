@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\Desktop\\FullStak\\Ex\\Solution1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{618F4AAE-6632-45AE-A38F-D50B1EE128C6}|Universidade.Dominio\\Universidade.Dominio.csproj|c:\\users\\pc\\desktop\\fullstak\\ex\\solution1\\universidade.dominio\\aluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{618F4AAE-6632-45AE-A38F-D50B1EE128C6}|Universidade.Dominio\\Universidade.Dominio.csproj|solutionrelative:universidade.dominio\\aluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EB4146F-754B-4AC8-849F-7A93302C8228}|Universidade.Servico\\Universidade.Servico.csproj|c:\\users\\pc\\desktop\\fullstak\\ex\\solution1\\universidade.servico\\alunoservico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EB4146F-754B-4AC8-849F-7A93302C8228}|Universidade.Servico\\Universidade.Servico.csproj|solutionrelative:universidade.servico\\alunoservico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EB4146F-754B-4AC8-849F-7A93302C8228}|Universidade.Servico\\Universidade.Servico.csproj|c:\\users\\pc\\desktop\\fullstak\\ex\\solution1\\universidade.servico\\ialunoservico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EB4146F-754B-4AC8-849F-7A93302C8228}|Universidade.Servico\\Universidade.Servico.csproj|solutionrelative:universidade.servico\\ialunoservico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EB4146F-754B-4AC8-849F-7A93302C8228}|Universidade.Servico\\Universidade.Servico.csproj|c:\\users\\pc\\desktop\\fullstak\\ex\\solution1\\universidade.servico\\universidade.servico.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7EB4146F-754B-4AC8-849F-7A93302C8228}|Universidade.Servico\\Universidade.Servico.csproj|solutionrelative:universidade.servico\\universidade.servico.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8678306-E025-4EBA-9B89-35CFE98901E0}|Universidade.Repositorio\\Universidade.Repositorio.csproj|c:\\users\\pc\\desktop\\fullstak\\ex\\solution1\\universidade.repositorio\\alunorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8678306-E025-4EBA-9B89-35CFE98901E0}|Universidade.Repositorio\\Universidade.Repositorio.csproj|solutionrelative:universidade.repositorio\\alunorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8678306-E025-4EBA-9B89-35CFE98901E0}|Universidade.Repositorio\\Universidade.Repositorio.csproj|c:\\users\\pc\\desktop\\fullstak\\ex\\solution1\\universidade.repositorio\\ialunorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8678306-E025-4EBA-9B89-35CFE98901E0}|Universidade.Repositorio\\Universidade.Repositorio.csproj|solutionrelative:universidade.repositorio\\ialunorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AlunoServico.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\FullStak\\Ex\\Solution1\\Universidade.Servico\\AlunoServico.cs",
+              "RelativeDocumentMoniker": "Universidade.Servico\\AlunoServico.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\FullStak\\Ex\\Solution1\\Universidade.Servico\\AlunoServico.cs",
+              "RelativeToolTip": "Universidade.Servico\\AlunoServico.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAwwAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T04:56:41.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Universidade.Servico",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\FullStak\\Ex\\Solution1\\Universidade.Servico\\Universidade.Servico.csproj",
+              "RelativeDocumentMoniker": "Universidade.Servico\\Universidade.Servico.csproj",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\FullStak\\Ex\\Solution1\\Universidade.Servico\\Universidade.Servico.csproj",
+              "RelativeToolTip": "Universidade.Servico\\Universidade.Servico.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-26T04:48:17.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IAlunoServico.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\FullStak\\Ex\\Solution1\\Universidade.Servico\\IAlunoServico.cs",
+              "RelativeDocumentMoniker": "Universidade.Servico\\IAlunoServico.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\FullStak\\Ex\\Solution1\\Universidade.Servico\\IAlunoServico.cs",
+              "RelativeToolTip": "Universidade.Servico\\IAlunoServico.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T04:48:48.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AlunoRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\FullStak\\Ex\\Solution1\\Universidade.Repositorio\\AlunoRepositorio.cs",
+              "RelativeDocumentMoniker": "Universidade.Repositorio\\AlunoRepositorio.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\FullStak\\Ex\\Solution1\\Universidade.Repositorio\\AlunoRepositorio.cs",
+              "RelativeToolTip": "Universidade.Repositorio\\AlunoRepositorio.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwAwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T04:33:24.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IAlunoRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\FullStak\\Ex\\Solution1\\Universidade.Repositorio\\IAlunoRepositorio.cs",
+              "RelativeDocumentMoniker": "Universidade.Repositorio\\IAlunoRepositorio.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\FullStak\\Ex\\Solution1\\Universidade.Repositorio\\IAlunoRepositorio.cs",
+              "RelativeToolTip": "Universidade.Repositorio\\IAlunoRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T04:30:45.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Aluno.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\FullStak\\Ex\\Solution1\\Universidade.Dominio\\Aluno.cs",
+              "RelativeDocumentMoniker": "Universidade.Dominio\\Aluno.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\FullStak\\Ex\\Solution1\\Universidade.Dominio\\Aluno.cs",
+              "RelativeToolTip": "Universidade.Dominio\\Aluno.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA/wBAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T04:27:06.536Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
